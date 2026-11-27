@@ -36,3 +36,7 @@ El asistente usa reglas explicables; no incorpora IA generativa ni simula una co
 CAN se define aquí como costo actual neto, con costos positivos y valor residual descontado como reducción del costo. Para elegir inversiones se deben validar los supuestos de servicio, horizonte y tasa común. La aplicación advierte cuando las tasas o vidas difieren.
 
 Referencias: [Vorne · OEE](https://www.oee.com/calculating-oee/), [NIST · curva de la bañera](https://www.itl.nist.gov/div898/handbook/apr/section1/apr124.htm), [NIST · modelo exponencial](https://www.itl.nist.gov/div898/handbook/apr/section1/apr161.htm).
+
+## Descargar resultados
+
+El botón **Descargar resultados en Excel** genera un archivo .xlsx con ocho hojas: Resumen, Indicadores, Confiabilidad, RCM, OEE, Costos, Activos y Curva de bañera. Incluye los datos actuales de las tres máquinas, ilustraciones, flujos, gráficos, recomendaciones y semáforos. Es un informe estático de resultados; vuelve a descargarlo para reflejar cambios. La exportación se realiza en el navegador, sin enviar los datos a un servidor. Se utiliza ExcelJS 4.4.0, distribuido con licencia MIT (EXCELJS-LICENSE.txt).
