@@ -10,7 +10,7 @@ Laboratorio académico interactivo de gestión del mantenimiento, en español. A
 - Matriz RCM editable y prioridades por NPR y consecuencias graves.
 - OEE, factores de pérdidas y capacidad productiva efectiva.
 - CAN y CAE de dos máquinas, tasas de 8 % y 6,75 %, vida inicial de cinco años, incluyendo tasa cero.
-- Perfil local, escenarios comparables, exportación CSV y JSON, restauración validada e impresión PDF.
+- Perfil y datos actuales guardados localmente en el navegador.
 
 ## Ejecutar y probar
 
@@ -29,7 +29,7 @@ En Settings → Pages, selecciona **Deploy from a branch**, rama **main**, carpe
 
 ## Datos y alcance
 
-Los datos iniciales son ficticios. Los expedientes y nombres introducidos se guardan en localStorage del navegador, sin enviarse a GitHub ni a un servidor. Exporta JSON para conservar o mover tu trabajo. Las fuentes de Google Fonts son opcionales y tienen tipografías locales de respaldo.
+Los datos iniciales son ficticios. Los datos actuales y nombres introducidos se guardan en localStorage del navegador, sin enviarse a GitHub ni a un servidor. Las fuentes de Google Fonts son opcionales y tienen tipografías locales de respaldo.
 
 El asistente usa reglas explicables; no incorpora IA generativa ni simula una conexión inexistente. El modelo de confiabilidad supone tasa constante; la curva de la bañera es un esquema conceptual. El análisis RCM es académico y debe validarse con fabricantes y responsables antes de uso industrial. Los límites de los semáforos se describen en la guía de la aplicación.
 
